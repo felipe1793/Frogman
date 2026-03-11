@@ -1,0 +1,9 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:GroupBox name="questao" style="top: 25%;">
+        <ui:Label text="Quanto é 0 x 127 ?" name="Titulo" style="align-self: center; top: auto;"/>
+        <ui:Button text="0" name="Resposta1" style="align-self: auto; align-items: auto; align-content: center; margin-left: 20%; margin-right: 20%;"/>
+        <ui:Button text="127" name="Resposta2" style="align-self: auto; align-items: auto; align-content: center; margin-left: 20%; margin-right: 20%;"/>
+        <ui:Button text="254" name="Resposta3" style="align-self: auto; align-items: auto; align-content: center; margin-left: 20%; margin-right: 20%;"/>
+        <ui:Button text="508" name="Resposta4" style="align-self: auto; align-items: auto; align-content: center; margin-left: 20%; margin-right: 20%;"/>
+    </ui:GroupBox>
+</ui:UXML>

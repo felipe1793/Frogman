@@ -1,0 +1,7 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:GroupBox name="boxFd" style="align-self: auto; justify-content: flex-start; align-content: flex-start; align-items: stretch; flex-direction: column; top: 20%; transition-timing-function: ease-in; transition-duration: 2s; transition-delay: 1s;">
+        <ui:Label text="🎉 Parabéns 🎉" name="fdPositivo" style="-unity-text-align: upper-center; color: rgb(59, 255, 0);"/>
+        <ui:Label text="😭 Errou 😭" name="fdNegativo" enable-rich-text="true" style="-unity-text-align: upper-center; color: rgb(255, 0, 0);"/>
+        <ui:Label text="Fim de jogo" name="fdFim" style="align-self: center; -unity-font-definition: url(&quot;project://database/Library/unity%20default%20resources?fileID=10102&amp;guid=0000000000000000e000000000000000&amp;type=0#LegacyRuntime&quot;); -unity-font-style: bold-and-italic; color: rgb(212, 212, 212);"/>
+    </ui:GroupBox>
+</ui:UXML>
